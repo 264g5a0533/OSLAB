@@ -13,3 +13,11 @@
 # file commands
 ![alt text](image-1.png)
 ![alt text](image-2.png)
+
+
+# 1b
+![alt text](11.PNG)
+![alt text](13.PNG)
+![alt text](12.PNG)
+  
+![alt text](1b1.PNG)  
